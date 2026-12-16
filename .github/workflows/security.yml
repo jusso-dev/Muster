@@ -16,10 +16,10 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
-      - uses: github/codeql-action/init@adfda868f108ac4222129de456ea554034a27db7 # v4
+      - uses: github/codeql-action/init@7bac640ac6f64ac363059485c29a32930e1abf66 # v4
         with:
           languages: javascript-typescript
-      - uses: github/codeql-action/analyze@adfda868f108ac4222129de456ea554034a27db7 # v4
+      - uses: github/codeql-action/analyze@7bac640ac6f64ac363059485c29a32930e1abf66 # v4
 
   dependencies-and-secrets:
     runs-on: ubuntu-24.04
@@ -33,7 +33,7 @@ jobs:
       - uses: pnpm/action-setup@f40ffcd9367d9f12939873eb1018b921a783ffaa # v4
         with:
           version: 11.17.0
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "24"
           cache: pnpm
